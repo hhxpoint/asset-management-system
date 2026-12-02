@@ -146,3 +146,12 @@ asset-management-system/
 ## License
 
 MIT License，详见 [LICENSE](LICENSE)。
+
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/asset-management-system" width="100%"></a>
+
+<sub>49 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
